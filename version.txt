@@ -1,11 +1,11 @@
 # Read by WoWPatcher.bat. One key=value per line. Lines starting with # are ignored.
-version=28
+version=29
 file=patch-4.MPQ
-sha256=9b4a602433d0e3ffc0fb1b5f9ad55a36160ed6161928b0f5606e5708e48a3b29
-size=6573043
+sha256=aa6e299f6689952f063ad56d71115fc6368bf6c9278726bbad7bfab8f97a998f
+size=6607287
 addons_file=addons.zip
 addons_sha256=9bbb2de244747c643ec3ca3583c70477c0ea4be2f46c29b885f1f1d441c4d943
 addons_size=1463059
 addons_list=DungeonObjective,BotPanel,Talented,ConversionTherapy,FishingLog,ReagentBankUI,DungeonClear,AIO_Client,MythicPlusMedia
 patcher_sha256=03d3ad78b365aefb82208c7543de6a12775aa52b36ae9cb737cad9ea898d9dce
-notes=Holiday update: new weapon models for the Christmas event. Blood elf Druids now have Arcane Torrent: the mana version outside Bear Form and the rage version in Bear Form, sharing one 2-minute cooldown.
+notes=Holiday update: more new weapon models for the Christmas event.
