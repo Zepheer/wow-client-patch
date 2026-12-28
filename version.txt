@@ -1,11 +1,11 @@
 # Read by WoWPatcher.bat. One key=value per line. Lines starting with # are ignored.
-version=31
+version=32
 file=patch-4.MPQ
-sha256=5dd78a7b205af61152ad320ab1ee4200480b8462437f3b16356ba0f75896d060
-size=6997075
+sha256=84daa34b27a3449890b03614e1688b87146aeca8598bef0b0083c1f97db24e87
+size=6996936
 addons_file=addons.zip
 addons_sha256=9bbb2de244747c643ec3ca3583c70477c0ea4be2f46c29b885f1f1d441c4d943
 addons_size=1463059
 addons_list=DungeonObjective,BotPanel,Talented,ConversionTherapy,FishingLog,ReagentBankUI,DungeonClear,AIO_Client,MythicPlusMedia
 patcher_sha256=03d3ad78b365aefb82208c7543de6a12775aa52b36ae9cb737cad9ea898d9dce
-notes=Holiday update: Santa's sleigh bells are now louder, carry further and ring more often.
+notes=Mythic+ update: affix buffs now show on enemies, with one stack for each key level.
